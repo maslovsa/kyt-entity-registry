@@ -29,7 +29,7 @@ MAX_BYTES: Final[int] = 50 * 1024
 # anything heavier than this is palette-quantized on the way in (28 KB at
 # first, lowered to 25 KB the same day for headroom). scripts/check_repo_size.py
 # fails CI before the tree gets near the limit again.
-SOFT_QUANTIZE_BYTES: Final[int] = 25 * 1024
+SOFT_QUANTIZE_BYTES: Final[int] = 20 * 1024
 QUANTIZE_MIN_GAIN: Final[float] = 0.85
 
 
