@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-11-26T12:53:44+00:00",
+  "generated_at": "2026-11-29T16:27:40+00:00",
   "entries": [
     {
       "slug": "catfee",
@@ -33402,6 +33402,29 @@
         "bank-of-east-asia",
         "hkbea",
         "hkbea.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "gomining",
+      "category": "mining",
+      "logo_path": "logos/mining/gomining.png",
+      "keywords": [
+        "gomining",
+        "gomining.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "tribute",
+      "category": "psp",
+      "logo_path": "logos/psp/tribute.png",
+      "keywords": [
+        "tribute.tg",
+        "tribute.top",
+        "trbt limited"
       ],
       "product_aliases": [],
       "sanctioned": false
