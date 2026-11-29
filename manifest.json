@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-11-29T19:54:43+00:00",
+  "generated_at": "2026-11-29T20:09:07+00:00",
   "entries": [
     {
       "slug": "catfee",
@@ -36829,6 +36829,276 @@
       "logo_path": "logos/psp/yookassa-ru.png",
       "keywords": [
         "yookassa"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "7money-co",
+      "category": "p2p",
+      "logo_path": "logos/p2p/7money-co.png",
+      "keywords": [
+        "7money"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "assist-ru",
+      "category": "psp",
+      "logo_path": "logos/psp/assist-ru.png",
+      "keywords": [
+        "assist"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "bankir-io",
+      "category": "p2p",
+      "logo_path": "logos/p2p/bankir-io.png",
+      "keywords": [
+        "bankir"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "btcchange24-com",
+      "category": "p2p",
+      "logo_path": "logos/p2p/btcchange24-com.png",
+      "keywords": [
+        "btcchange24"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "cash-bit-com",
+      "category": "p2p",
+      "logo_path": "logos/p2p/cash-bit-com.png",
+      "keywords": [
+        "cash-bit"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "cashalot-one",
+      "category": "p2p",
+      "logo_path": "logos/p2p/cashalot-one.png",
+      "keywords": [
+        "cashalot"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "click-uz",
+      "category": "psp",
+      "logo_path": "logos/psp/click-uz.png",
+      "keywords": [
+        "click"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "cloudpayments-ru",
+      "category": "psp",
+      "logo_path": "logos/psp/cloudpayments-ru.png",
+      "keywords": [
+        "cloudpayments"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "crypto-trans-com",
+      "category": "p2p",
+      "logo_path": "logos/p2p/crypto-trans-com.png",
+      "keywords": [
+        "crypto-trans"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "eexchanger-co",
+      "category": "p2p",
+      "logo_path": "logos/p2p/eexchanger-co.png",
+      "keywords": [
+        "eexchanger"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "en-flashobmen-io",
+      "category": "p2p",
+      "logo_path": "logos/p2p/en-flashobmen-io.png",
+      "keywords": [
+        "en.flashobmen"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "epichange-online",
+      "category": "p2p",
+      "logo_path": "logos/p2p/epichange-online.png",
+      "keywords": [
+        "epichange"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "exchange-express",
+      "category": "p2p",
+      "logo_path": "logos/p2p/exchange-express.png",
+      "keywords": [
+        "exchange"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "exchangemafia-com",
+      "category": "p2p",
+      "logo_path": "logos/p2p/exchangemafia-com.png",
+      "keywords": [
+        "exchangemafia"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "exchangex-biz",
+      "category": "p2p",
+      "logo_path": "logos/p2p/exchangex-biz.png",
+      "keywords": [
+        "exchangex"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "exwell-io",
+      "category": "p2p",
+      "logo_path": "logos/p2p/exwell-io.png",
+      "keywords": [
+        "exwell"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "magnatus-com",
+      "category": "p2p",
+      "logo_path": "logos/p2p/magnatus-com.png",
+      "keywords": [
+        "magnatus"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "mario-zone",
+      "category": "p2p",
+      "logo_path": "logos/p2p/mario-zone.png",
+      "keywords": [
+        "mario"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "master-change-io",
+      "category": "p2p",
+      "logo_path": "logos/p2p/master-change-io.png",
+      "keywords": [
+        "master-change"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "n-change-net",
+      "category": "p2p",
+      "logo_path": "logos/p2p/n-change-net.png",
+      "keywords": [
+        "n-change"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "obama-ru",
+      "category": "p2p",
+      "logo_path": "logos/p2p/obama-ru.png",
+      "keywords": [
+        "obama"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "secureshift-io",
+      "category": "p2p",
+      "logo_path": "logos/p2p/secureshift-io.png",
+      "keywords": [
+        "secureshift"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "sfchanger-com",
+      "category": "p2p",
+      "logo_path": "logos/p2p/sfchanger-com.png",
+      "keywords": [
+        "sfchanger"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "sharky-one",
+      "category": "p2p",
+      "logo_path": "logos/p2p/sharky-one.png",
+      "keywords": [
+        "sharky"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "swappix-io",
+      "category": "p2p",
+      "logo_path": "logos/p2p/swappix-io.png",
+      "keywords": [
+        "swappix"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "unomoney-net",
+      "category": "p2p",
+      "logo_path": "logos/p2p/unomoney-net.png",
+      "keywords": [
+        "unomoney"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "xbit-money",
+      "category": "p2p",
+      "logo_path": "logos/p2p/xbit-money.png",
+      "keywords": [
+        "xbit"
       ],
       "product_aliases": [],
       "sanctioned": false
