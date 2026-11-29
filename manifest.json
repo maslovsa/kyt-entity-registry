@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-11-29T19:21:39+00:00",
+  "generated_at": "2026-11-29T19:41:12+00:00",
   "entries": [
     {
       "slug": "catfee",
@@ -33489,6 +33489,26 @@
       "logo_path": "logos/gambling/sportbet-one.png",
       "keywords": [
         "sportbet.one"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "vave",
+      "category": "gambling",
+      "logo_path": "logos/gambling/vave.png",
+      "keywords": [
+        "vave.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "instant-casino",
+      "category": "gambling",
+      "logo_path": "logos/gambling/instant-casino.png",
+      "keywords": [
+        "instantcasino.com"
       ],
       "product_aliases": [],
       "sanctioned": false
