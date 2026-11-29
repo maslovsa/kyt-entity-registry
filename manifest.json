@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-11-29T16:27:40+00:00",
+  "generated_at": "2026-11-29T19:21:39+00:00",
   "entries": [
     {
       "slug": "catfee",
@@ -33425,6 +33425,70 @@
         "tribute.tg",
         "tribute.top",
         "trbt limited"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "coins-game",
+      "category": "gambling",
+      "logo_path": "logos/gambling/coins-game.png",
+      "keywords": [
+        "coins.game"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "jackpotter-com",
+      "category": "gambling",
+      "logo_path": "logos/gambling/jackpotter-com.png",
+      "keywords": [
+        "jackpotter",
+        "jackpotter.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "rollhub-com",
+      "category": "gambling",
+      "logo_path": "logos/gambling/rollhub-com.png",
+      "keywords": [
+        "rollhub",
+        "rollhub.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "rain-gg",
+      "category": "gambling",
+      "logo_path": "logos/gambling/rain-gg.png",
+      "keywords": [
+        "rain.gg"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "sneket",
+      "category": "gambling",
+      "logo_path": "logos/gambling/sneket.png",
+      "keywords": [
+        "sneket",
+        "sneket.com",
+        "sneket.net"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "sportbet-one",
+      "category": "gambling",
+      "logo_path": "logos/gambling/sportbet-one.png",
+      "keywords": [
+        "sportbet.one"
       ],
       "product_aliases": [],
       "sanctioned": false
