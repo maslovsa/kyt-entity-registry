@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-11-30T10:22:21+00:00",
+  "generated_at": "2026-11-30T10:26:27+00:00",
   "entries": [
     {
       "slug": "catfee",
@@ -37253,6 +37253,106 @@
       "keywords": [
         "crystalex",
         "crystalex.io"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "el-casino",
+      "category": "gambling",
+      "logo_path": "logos/gambling/el-casino.png",
+      "keywords": [
+        "elcas.app"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "narbet",
+      "category": "gambling",
+      "logo_path": "logos/gambling/narbet.png",
+      "keywords": [
+        "nar.bet"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "dicether",
+      "category": "gambling",
+      "logo_path": "logos/gambling/dicether.png",
+      "keywords": [
+        "dicether.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "bustabit",
+      "category": "gambling",
+      "logo_path": "logos/gambling/bustabit.png",
+      "keywords": [
+        "bustabit.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "bspin",
+      "category": "gambling",
+      "logo_path": "logos/gambling/bspin.png",
+      "keywords": [
+        "bspin.io"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "betmode",
+      "category": "gambling",
+      "logo_path": "logos/gambling/betmode.png",
+      "keywords": [
+        "betmode.io"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "betchain-com",
+      "category": "gambling",
+      "logo_path": "logos/gambling/betchain-com.png",
+      "keywords": [
+        "betchain.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "diceoncrack-com",
+      "category": "gambling",
+      "logo_path": "logos/gambling/diceoncrack-com.png",
+      "keywords": [
+        "diceoncrack.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "dicenow-com",
+      "category": "gambling",
+      "logo_path": "logos/gambling/dicenow-com.png",
+      "keywords": [
+        "dicenow.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "ethexbet",
+      "category": "gambling",
+      "logo_path": "logos/gambling/ethexbet.png",
+      "keywords": [
+        "ethex.bet"
       ],
       "product_aliases": [],
       "sanctioned": false
