@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-11-30T13:45:20+00:00",
+  "generated_at": "2026-11-30T14:08:52+00:00",
   "entries": [
     {
       "slug": "catfee",
@@ -37415,6 +37415,46 @@
       "logo_path": "logos/exchanges/pocket-broker.png",
       "keywords": [
         "pocket-broker.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "darilo",
+      "category": "gambling",
+      "logo_path": "logos/gambling/darilo.png",
+      "keywords": [
+        "darilo_robot"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "casemint",
+      "category": "gambling",
+      "logo_path": "logos/gambling/casemint.png",
+      "keywords": [
+        "casemint_bot"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "gift-spinner",
+      "category": "gambling",
+      "logo_path": "logos/gambling/gift-spinner.png",
+      "keywords": [
+        "giftspinnerbot"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "aura-case",
+      "category": "gambling",
+      "logo_path": "logos/gambling/aura-case.png",
+      "keywords": [
+        "auracasesbot"
       ],
       "product_aliases": [],
       "sanctioned": false
