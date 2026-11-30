@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-11-30T11:38:19+00:00",
+  "generated_at": "2026-11-30T13:45:20+00:00",
   "entries": [
     {
       "slug": "catfee",
@@ -37365,6 +37365,56 @@
         "trudexchange",
         "trudex exchange",
         "trudexchange_official"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "pgon-pro",
+      "category": "wallet",
+      "logo_path": "logos/wallet/pgon-pro.png",
+      "keywords": [
+        "pgon.pro"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "pipl-io",
+      "category": "psp",
+      "logo_path": "logos/psp/pipl-io.png",
+      "keywords": [
+        "pipl.io"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "alpari-com",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/alpari-com.png",
+      "keywords": [
+        "alpari.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "olymptrade-com",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/olymptrade-com.png",
+      "keywords": [
+        "olymptrade.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "pocket-broker",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/pocket-broker.png",
+      "keywords": [
+        "pocket-broker.com"
       ],
       "product_aliases": [],
       "sanctioned": false
