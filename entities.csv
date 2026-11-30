@@ -3998,3 +3998,7 @@ sharky-one,Sharky,p2p,100,sharky.one,sharky,,manual,2026-11-30,true,fdf7ed62ff3c
 swappix-io,Swappix,p2p,100,swappix.io,swappix,,manual,2026-11-30,true,0e6326dbc1b33ff51e3d9238264e33309d6375018a3d8094fe0a38d460c858cc
 unomoney-net,Unomoney,p2p,100,unomoney.net,unomoney,,manual,2026-11-30,true,4ed81a681fa1ec564f9ce35e6f328b4df8e64664d84d22eb811c568522b148b3
 xbit-money,XbitMoney,p2p,100,xbit.money,xbit,,manual,2026-11-30,true,b60c0592db6105c09b5d15411d81bcfd1063990f83d7e9b97bc4d87b89fcfe73
+wanchain,Wanchain,bridge,50,wanchain.org,"wanchain,wanbridge",,manual,2026-11-30,true,4385a617c5550c60fe707471ff829920a362c0435a920d13bb5cb2344c1ae719
+kiwidex,Kiwidex,dex,50,kiwidex.io,"kiwidex,kiwidex.io",,manual,2026-11-30,true,fe637a37b495f898d4871ee3fe317c4e8cee28062a6ce3077458025c4dedb14c
+cryptochain,CryptoChain,staking_provider,50,cryptochain.network,cryptochain.network,,manual,2026-11-30,true,3d90494a1502a7b8cb200c8a4aae1ac45b47c6d04c45bf96004df664f03f93a9
+tronex-net,TRONex,scam,50,tronex.net,tronex.net,,manual,2026-11-30,true,e4015cd6e9c782eafa210e9ccc7df20944234f5cd2dfba6c26856b92ef938de2

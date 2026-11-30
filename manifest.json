@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-11-29T20:09:07+00:00",
+  "generated_at": "2026-11-30T07:37:38+00:00",
   "entries": [
     {
       "slug": "catfee",
@@ -37099,6 +37099,48 @@
       "logo_path": "logos/p2p/xbit-money.png",
       "keywords": [
         "xbit"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "wanchain",
+      "category": "bridge",
+      "logo_path": "logos/bridge/wanchain.png",
+      "keywords": [
+        "wanchain",
+        "wanbridge"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "kiwidex",
+      "category": "dex",
+      "logo_path": "logos/dex/kiwidex.png",
+      "keywords": [
+        "kiwidex",
+        "kiwidex.io"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "cryptochain",
+      "category": "staking_provider",
+      "logo_path": "logos/staking_provider/cryptochain.png",
+      "keywords": [
+        "cryptochain.network"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "tronex-net",
+      "category": "scam",
+      "logo_path": "logos/scam/tronex-net.png",
+      "keywords": [
+        "tronex.net"
       ],
       "product_aliases": [],
       "sanctioned": false
