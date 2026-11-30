@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-11-30T10:26:27+00:00",
+  "generated_at": "2026-11-30T11:38:05+00:00",
   "entries": [
     {
       "slug": "catfee",
@@ -37355,6 +37355,20 @@
         "ethex.bet"
       ],
       "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "trudexchange",
+      "category": "otc_desk",
+      "logo_path": "logos/otc_desk/trudexchange.png",
+      "keywords": [
+        "trudexchange",
+        "trudex exchange",
+        "trudexchange_official"
+      ],
+      "product_aliases": [
+        "TRUDEX"
+      ],
       "sanctioned": false
     }
   ]
