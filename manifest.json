@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-02T21:28:05+00:00",
+  "generated_at": "2026-12-06T09:18:37+00:00",
   "entries": [
     {
       "slug": "catfee",
@@ -37485,6 +37485,29 @@
       "logo_path": "logos/p2p/umapay-online.png",
       "keywords": [
         "umapay"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "accountable",
+      "category": "defi",
+      "logo_path": "logos/defi/accountable.png",
+      "keywords": [
+        "accountable",
+        "accountable.capital"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "bitty-vaults",
+      "category": "defi",
+      "logo_path": "logos/defi/bitty-vaults.png",
+      "keywords": [
+        "bitty",
+        "bitty vaults",
+        "bitty.io"
       ],
       "product_aliases": [],
       "sanctioned": false
