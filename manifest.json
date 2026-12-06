@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-06T09:18:37+00:00",
+  "generated_at": "2026-12-06T16:40:32+00:00",
   "entries": [
     {
       "slug": "catfee",
@@ -37508,6 +37508,17 @@
         "bitty",
         "bitty vaults",
         "bitty.io"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "totalcoin-io",
+      "category": "p2p",
+      "logo_path": "logos/p2p/totalcoin-io.png",
+      "keywords": [
+        "totalcoin",
+        "totalcoin.io"
       ],
       "product_aliases": [],
       "sanctioned": false
