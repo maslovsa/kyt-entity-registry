@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-08T15:21:53+00:00",
+  "generated_at": "2026-12-08T15:23:59+00:00",
   "entries": [
     {
       "slug": "catfee",
@@ -26749,8 +26749,7 @@
       "category": "defi",
       "logo_path": "logos/defi/ether-fi.png",
       "keywords": [
-        "ether.fi",
-        "ether"
+        "ether.fi"
       ],
       "product_aliases": [],
       "sanctioned": false

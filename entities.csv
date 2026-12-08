@@ -2511,7 +2511,7 @@ coinjar-com,Coinjar.com,exchange,84.2,coinjar.com,"coinjar,coinjar.com",,fetched
 coinsbit-io,Coinsbit.io,exchange,84.2,coinsbit.io,"coinsbit,coinsbit.io",,fetched,2026-05-26,false,bf99e6b131e686db2776ec1dc5da5eefdc68bf909f28be04d1e4257f822b96ee
 depay-com,DePay.com,psp,84.2,depay.com,"depay,depay.com",,fetched,2026-05-26,false,af03a373a7c22ae3845ebe2943ab4debf98ba0468b710be91ec2cc1b55e452b3
 dtcpay-com,Dtcpay.com,psp,84.2,dtcpay.com,"dtcpay.com,dtcpay com,dtcpay-com,dtcpay",,manual,2026-07-15,true,8623a9dbeaeaa9710ff757fb084a30f2eb0a26eb7adae50cfffb5b842032ecd4
-ether-fi,Ether.fi,defi,84.2,ether.fi,"ether.fi,ether",,fetched,2026-05-26,false,1c1223bd91b317d3e19b319f495fcaa72509fed3d157d3a5bc18db9204098eee
+ether-fi,Ether.fi,defi,84.2,ether.fi,ether.fi,,fetched,2026-05-26,false,1c1223bd91b317d3e19b319f495fcaa72509fed3d157d3a5bc18db9204098eee
 famemarkets,FameMarkets,exchange,84.2,,,,synthetic,2026-10-14,false,e8a5338e3e00feae3ad86b29982815038496f883f4afbbe9ee1a0bcfccc2c59f
 feee-io,Feee.io,defi,84.2,feee.io,"feee.io,feee,feee-io,feeeio",,manual,2026-05-25,true,d66d549d86818b3ff09a03e1198343f36e1ac24eed2ae356ab0b94acf42f8fee
 flow-traders,Flow Traders,otc_desk,84.2,,"flow traders,flow-traders",,fetched,2026-07-15,true,e6471f7aacffeaeab6edcde7c6a355a59f69adec4498d27796a09b44a43cb9c5
