@@ -2283,7 +2283,6 @@ coinw-com,Coinw.com,exchange,100,coinw.com,coinw,,fetched,2026-05-26,false,1609e
 cropty-io,Cropty,wallet,94.5,cropty.io,cropty,,manual,2026-04-29,true,10e658fea89b4c95c770085eb5fc30b0dc81437de60d7214d5d12019ada0cb4f
 stealthex-io,StealthEX.io,exchange,94.5,stealthex.io,stealthex,,manual,2026-04-29,true,942baae6406a812984c66440755648ec875aa913326141ee150a3dc9a0250267
 tronlink,TronLink,wallet,94.5,tronlink.org,tronlink,,manual,2026-04-29,true,f122305fcf920a8470d7530ffbb818ec0af9ad04e728cf75eada5dd9e3fa0357
-maicoinmax-max-exchange,MaiCoinMAX - MAX Exchange,exchange,99.8,,"maicoinmax,max exchange",,manual,2026-05-13,true,5e288c30a26621584176afb5d6fa02812a88b4975bbce18c6b101ea146b1c2af
 simpleswap-io,SimpleSwap.io,exchange,94.2,simpleswap.io,simpleswap,,manual,2026-04-29,true,5244a850571125ba641203fef8ed01f118ab5a032c756249473947d6863af0a9
 pintu-id,Pintu,exchange,95.2,pintu.co.id,"pintu,pintu co id,pintu.co.id",,manual,2026-04-29,true,9310ea267a5123bedfde1b1c60f6a2e078402106353e80a4316204b0b36f01dc
 tokenpocket,TokenPocket,wallet,94.0,tokenpocket.pro,tokenpocket,,manual,2026-04-29,true,63704b74c7e34cc3fc15448a5358fba01b92654c71b6d35d3ae6294b4e7b44f4
@@ -2942,7 +2941,7 @@ compounderfinance,CompounderFinance,defi,50.4,,,,synthetic,2026-10-14,false,391b
 etnproduct,EtnProduct,defi,50.4,,,,synthetic,2026-08-17,false,85bbad21a7733d615119c4785123553658f6d3de1a47eee654998b19a6598619
 firebirdpair,FireBirdPair,defi,50.4,,,,synthetic,2026-08-17,false,32707aa20c213738c8cd3db70300c83f0542bbe82f3b4de82f3613e1093f5f82
 liquiditytokens,Liquiditytokens,defi,50.4,,,,synthetic,2026-08-17,false,691533c1d75fa83506d87ce1ae890bf24eaf0e3c8b8a90ac600bde21f31db5d8
-maicoin-com,Maicoin.com,exchange,96.8,maicoin.com,"maicoin,maicoin.com",,fetched,2026-05-26,false,b4dd9f454729b5d8e9b2769aa1fddd2dfe4b1db7c584514be5b52d05c1696c5c
+maicoin-com,MaiCoin / MAX,exchange,99.8,maicoin.com,"maicoin,maicoin.com,maicoinmax,max exchange",,fetched,2026-05-26,false,b4dd9f454729b5d8e9b2769aa1fddd2dfe4b1db7c584514be5b52d05c1696c5c
 prxvt,PRXVT,defi,49.7,,,,synthetic,2026-08-17,false,7a8d639355c9ecb4c564f6b0c3619d1a88535864f0c337bf33b320492c546bb4
 futureswap,futureswap,defi,49.0,,futureswap,,fetched,2026-05-11,false,745ec088ee4a3a099904112a14dcf60025476756d2f4de4cbce6ad9018f39d50
 sharwafinance,SharwaFinance,defi,49.0,,,,synthetic,2026-08-17,false,9b3b8e87a9d93311220220d630adbd3aa9bb58104a02dc9467b1deac3412afd5

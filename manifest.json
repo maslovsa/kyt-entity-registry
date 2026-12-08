@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-08T05:30:55+00:00",
+  "generated_at": "2026-12-08T05:48:22+00:00",
   "entries": [
     {
       "slug": "catfee",
@@ -24290,17 +24290,6 @@
       "sanctioned": false
     },
     {
-      "slug": "maicoinmax-max-exchange",
-      "category": "exchange",
-      "logo_path": "logos/exchanges/maicoinmax-max-exchange.png",
-      "keywords": [
-        "maicoinmax",
-        "max exchange"
-      ],
-      "product_aliases": [],
-      "sanctioned": false
-    },
-    {
       "slug": "simpleswap-io",
       "category": "exchange",
       "logo_path": "logos/exchanges/simpleswap-io.png",
@@ -30658,7 +30647,9 @@
       "logo_path": "logos/exchanges/maicoin-com.png",
       "keywords": [
         "maicoin",
-        "maicoin.com"
+        "maicoin.com",
+        "maicoinmax",
+        "max exchange"
       ],
       "product_aliases": [],
       "sanctioned": false
