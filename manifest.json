@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-06T16:40:32+00:00",
+  "generated_at": "2026-12-08T05:30:55+00:00",
   "entries": [
     {
       "slug": "catfee",
@@ -37519,6 +37519,16 @@
       "keywords": [
         "totalcoin",
         "totalcoin.io"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "charged-particles",
+      "category": "defi",
+      "logo_path": "logos/defi/charged-particles.png",
+      "keywords": [
+        "charged particles"
       ],
       "product_aliases": [],
       "sanctioned": false
