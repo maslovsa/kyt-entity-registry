@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-08T05:48:22+00:00",
+  "generated_at": "2026-12-08T15:21:53+00:00",
   "entries": [
     {
       "slug": "catfee",
@@ -37520,6 +37520,26 @@
       "logo_path": "logos/defi/charged-particles.png",
       "keywords": [
         "charged particles"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "ethorse",
+      "category": "gambling",
+      "logo_path": "logos/gambling/ethorse.png",
+      "keywords": [
+        "ethorse"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "cryptosportz",
+      "category": "gambling",
+      "logo_path": "logos/gambling/cryptosportz.png",
+      "keywords": [
+        "cryptosportz"
       ],
       "product_aliases": [],
       "sanctioned": false
