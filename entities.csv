@@ -4050,7 +4050,7 @@ crypfine-com,CrypFine,exchange,50,crypfine.com,"crypfine,crypfine.com",,manual,2
 coinchief-omnix,CoinChief (OmniX),exchange,50,omnix.vin,"coinchief,coin chief,omnix.vin,coinchief.io",,none,,true,
 voox-com,VOOX Exchange,exchange,50,voox.com,"voox,voox exchange,voox.com",,none,,true,
 koinbay-com,KoinBay,exchange,50,koinbay.com,"koinbay,koinbay.com",,manual,2026-12-10,true,9af471c6c39ee5a6570345a4caad794acab3e2de91139a3dc0340f7b3d68f532
-secondbtc-com,SecondBTC,exchange,50,secondbtc.com,"secondbtc,secondbtc.com",,none,,true,
+secondbtc-com,SecondBTC,exchange,50,secondbtc.com,"secondbtc,secondbtc.com",,manual,2026-12-10,true,eed75b5a7e3dae0e703119aa53d2df99930ac5aea99f2a0893f988ac4722ead8
 astralx-com,AstralX,exchange,50,astralx.com,"astralx,astralx.com",,manual,2026-12-10,true,1ec1127ae528771914864fea8909df1715bd89800365f2d1ded8ca154dd1f197
 gate-us,Gate US,exchange,50,gate.com,"gate us:,gate us exchange",,manual,2026-12-10,true,bb8d7bbbf99cd382c4508193783b2d2bc6c31123dd1784b9cbe43070e205c3ca
 bybit-eu,Bybit EU,exchange,50,bybit.eu,"bybit eu,bybit.eu,bybit eu gmbh",,manual,2026-12-10,true,17842856241373db59bd62a0758b3ff2a8aae085faf3f985cc2ccf815ca8ad76
