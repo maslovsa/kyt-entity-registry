@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-10T14:54:54+00:00",
+  "generated_at": "2026-12-10T14:59:09+00:00",
   "entries": [
     {
       "slug": "catfee",
@@ -37628,8 +37628,8 @@
       "category": "exchange",
       "logo_path": "logos/exchanges/gate-us.png",
       "keywords": [
-        "gate us",
-        "gate.us"
+        "gate us:",
+        "gate us exchange"
       ],
       "product_aliases": [],
       "sanctioned": false
@@ -37651,9 +37651,9 @@
       "category": "exchange",
       "logo_path": "logos/exchanges/one-trading.png",
       "keywords": [
-        "one trading",
         "onetrading",
         "onetrading.com",
+        "one trading exchange",
         "bitpanda pro"
       ],
       "product_aliases": [],
@@ -37756,9 +37756,7 @@
       "category": "exchange",
       "logo_path": "logos/exchanges/young-platform.png",
       "keywords": [
-        "young platform",
-        "youngplatform",
-        "youngplatform.com"
+        "young platform"
       ],
       "product_aliases": [],
       "sanctioned": false
