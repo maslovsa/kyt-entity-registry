@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-08T15:23:59+00:00",
+  "generated_at": "2026-12-10T14:54:54+00:00",
   "entries": [
     {
       "slug": "catfee",
@@ -37539,6 +37539,238 @@
       "logo_path": "logos/gambling/cryptosportz.png",
       "keywords": [
         "cryptosportz"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "binance-tr",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/binance-tr.png",
+      "keywords": [
+        "binance tr",
+        "binance.tr",
+        "trbinance",
+        "binance turkey"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "binance-th",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/binance-th.png",
+      "keywords": [
+        "binance th",
+        "binance.th",
+        "gulf binance"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "echobit-com",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/echobit-com.png",
+      "keywords": [
+        "echobit",
+        "echobit.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "hashkey-global",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/hashkey-global.png",
+      "keywords": [
+        "hashkey global",
+        "global.hashkey.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "crypfine-com",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/crypfine-com.png",
+      "keywords": [
+        "crypfine",
+        "crypfine.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "koinbay-com",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/koinbay-com.png",
+      "keywords": [
+        "koinbay",
+        "koinbay.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "astralx-com",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/astralx-com.png",
+      "keywords": [
+        "astralx",
+        "astralx.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "gate-us",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/gate-us.png",
+      "keywords": [
+        "gate us",
+        "gate.us"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "bybit-eu",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/bybit-eu.png",
+      "keywords": [
+        "bybit eu",
+        "bybit.eu",
+        "bybit eu gmbh"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "one-trading",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/one-trading.png",
+      "keywords": [
+        "one trading",
+        "onetrading",
+        "onetrading.com",
+        "bitpanda pro"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "bitcastle-io",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/bitcastle-io.png",
+      "keywords": [
+        "bitcastle",
+        "bitcastle.io"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "emirex-com",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/emirex-com.png",
+      "keywords": [
+        "emirex",
+        "emirex.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "figure-markets",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/figure-markets.png",
+      "keywords": [
+        "figure markets",
+        "figuremarkets",
+        "figuremarkets.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "hata-io",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/hata-io.png",
+      "keywords": [
+        "hata.io",
+        "hata exchange",
+        "hata global"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "bitbaby-com",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/bitbaby-com.png",
+      "keywords": [
+        "bitbaby",
+        "bitbaby.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "cube-exchange",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/cube-exchange.png",
+      "keywords": [
+        "cube exchange",
+        "cube.exchange"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "upbit-indonesia",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/upbit-indonesia.png",
+      "keywords": [
+        "upbit indonesia",
+        "upbit.co.id",
+        "id.upbit.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "aivora-com",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/aivora-com.png",
+      "keywords": [
+        "aivora",
+        "aivora.com",
+        "aivora exchange"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "young-platform",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/young-platform.png",
+      "keywords": [
+        "young platform",
+        "youngplatform",
+        "youngplatform.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "mudrex",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/mudrex.png",
+      "keywords": [
+        "mudrex",
+        "mudrex.com",
+        "rpfas technologies"
       ],
       "product_aliases": [],
       "sanctioned": false
