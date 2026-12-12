@@ -4070,3 +4070,41 @@ bit2c,Bit2C,exchange,50,bit2c.co.il,"bit2c,bit2c.co.il",,none,,true,
 young-platform,Young Platform,exchange,50,youngplatform.com,young platform,,manual,2026-12-10,true,3158c78bd4a9d62df1d24bb93fc3edadc83d251394706531020a1ef3a7b8cd99
 mudrex,Mudrex,exchange,50,mudrex.com,"mudrex,mudrex.com,rpfas technologies",,manual,2026-12-10,true,16c6c1e29e8d31cfa2b142110f6e3815251265e319d11d2f94000057e3895d3d
 difx,DIFX,exchange,50,difx.com,"difx,difx.com,digital financial exchange",,none,,true,
+aavegotchi,Aavegotchi,nft_marketplace,50,aavegotchi.com,"aavegotchi,aavegotchi.com",,manual,2026-12-12,true,d284a24e725549eb0d562e33c82e6e2c0517862298835a8bba44e38235958d3e
+alt-co,alt.co,otc_desk,50,alt.co,"alt co,alt.co",,manual,2026-12-12,true,279d8c98fb681f8e66afe8acc74253b09d63951dd7325667468bc0f23b227cb4
+antalpha,Antalpha,custodian,50,antalpha.com,"antalpha,antalpha.com",,manual,2026-12-12,true,edacb9d01082f2c2f734f274be879bc0f6ae07604b2e12c83d8ee06d4148cc4c
+arcus,Arcus,dex,50,arcus.xyz,"arcus,arcus.xyz",,manual,2026-12-12,true,9e74f18e6a1895d2846dd3e19e399973e65c2ab5d20590018014949f1286fad1
+aurory,Aurory,nft_marketplace,50,aurory.io,"aurory,aurory.io",,manual,2026-12-12,true,0146ebe3a9dc5cbfccfd419ec571e5a8ead0c27e4927a5fd0970a5318ba611a7
+big-time,Big Time,nft_marketplace,50,bigtime.gg,"big time,bigtime.gg",,manual,2026-12-12,true,1aa04d9cadec6f7c01d1b772f72f9e6aca5cd002ebe55796e3a014b7a716f859
+blockfills,BlockFills,otc_desk,50,blockfills.com,"blockfills,blockfills.com",,manual,2026-12-12,true,5ab6b1d0daa38ea09b24116d4927f3d54872e4782cc9c3b5902b77678b29c170
+bsdigital,Boerse Stuttgart Digital,exchange,50,bsdigital.com,"boerse stuttgart digital,bsdigital,bsdigital.com",,manual,2026-12-12,true,e085546288427a6237c86acbd83b3de18ebbebf74cb719e2c27d06262c566b59
+cactus-custody,Cactus Custody,custodian,50,mycactus.com,"cactus custody,mycactus.com",,manual,2026-12-12,true,d199a99aa2abaa1f35d2f653a94d87d50cf249a342412b7c9bcbbbeca2c00671
+caldera,Caldera,defi,50,caldera.xyz,"caldera,caldera.xyz",,manual,2026-12-12,true,b1c536f4c46227eba3d6c308b60287f97d3e135c18c1384b7bbec054f7c43cae
+dbs,DBS Bank,bank,50,dbs.com,"dbs,dbs bank,dbs.com",,manual,2026-12-12,true,8d7146ae5cd3e8a1be4727629d92232954e177a9ec12d8073b436dcdff8b481a
+defi-app,DeFi.app,defi,50,defi.app,"defi app,defi.app",,manual,2026-12-12,true,fe123f6a7c85fef6d6932024e0415bba77abe90d063def0cd9ae2bdff1bfad7b
+gfal,GFAL,nft_marketplace,50,gfal.com,"gfal,gfal.com",,manual,2026-12-12,true,6f409a225defdb70baed3bbcf25771981b7245c309da38dba6372a7b859551c2
+hedgehog-market,Hedgehog Market,defi,50,hedgehog.markets,"hedgehog market,hedgehog.markets",,manual,2026-12-12,true,8c77493464c6a7d5f4024e8b17d410dd9ab7bbd1e4beed9cc1636f4daa5bebf7
+into-space,Space,defi,50,into.space,"into space,into.space,space",,manual,2026-12-12,true,1c5d96698b00fbf78656745cc50623c55587f9301f94bb75ec8235ae90f1d98c
+keyrock,Keyrock,otc_desk,50,keyrock.com,"keyrock,keyrock.com",,manual,2026-12-12,true,9341b3c19756478df8bdcec22426e8ae9cd57605c6f03cc10fc7f2284ac80286
+obyte,Obyte,defi,50,obyte.org,"obyte,obyte.org",,manual,2026-12-12,true,19bbb6e4c5d7ed119a9cca302efab05a9cdee17416d6e13cb38f111080e16dd3
+opinion-labs,Opinion Labs,defi,50,opinion.trade,"opinion labs,opinion.trade",,manual,2026-12-12,true,3696d39852603f6c1c53970bf29161895450b8c5746ace26af598b79ece1ac41
+pixels,Pixels,nft_marketplace,50,pixels.xyz,"pixels,pixels.xyz",,manual,2026-12-12,true,627309fe463f8afbe9806d9fe14580137eef8078eea9b43178d1e67adb005a8d
+privacy-cash,Privacy Cash,mixer,50,privacycash.org,"privacy cash,privacycash.org",,manual,2026-12-12,true,e82332102f7123f64c44587d0b5cd0b8d9485f38334e72fa5f37797a10448fb0
+probable,Probable,defi,50,probable.markets,"probable,probable.markets",,manual,2026-12-12,true,5319977ec32540cfd641912c0c7f1117890666c1c3696f937d6adbd70c08f522
+prospectors,Prospectors,nft_marketplace,50,prospectors.io,"prospectors,prospectors.io",,manual,2026-12-12,true,c72b4f260a3eedbcce8055f1a9b9da59e1424e80d3264af61e368053cbaa1362
+prosper-so,Prosper,gambling,50,prosper.so,"prosper,prosper so,prosper.so",,manual,2026-12-12,true,34fd75559ef7ddfa5ee3a717547177a84d26ef29d0a84593e7510e0c2070f910
+rain-protocol,Rain Protocol,defi,50,rain.one,"rain protocol,rain.one",,manual,2026-12-12,true,b5a23d71b5daffe1532869db40c5041fb8e0e0d8535dae5b9188ba9d3958e010
+river,River,exchange,50,river.com,"river,river.com",,manual,2026-12-12,true,f5169d670653f469d2352262554614479898e956fb33c041fa047a82f83a18ae
+sipher,Sipher,nft_marketplace,50,playsipher.com,"playsipher.com,sipher",,manual,2026-12-12,true,a477cd1cbdc7a4f542a5747c9b0484745bfa137d362b55a1646b7d4e08a32222
+solforge-fusion,SolForge Fusion,nft_marketplace,50,solforgefusion.com,"solforge fusion,solforgefusion.com",,manual,2026-12-12,true,760ffe18f3731440da9f2b0441c8a79c5d843b121f2ff7f885120cd1bc51fc68
+tokenlon,Tokenlon,dex,50,tokenlon.im,"tokenlon,tokenlon.im",,manual,2026-12-12,true,f9147614cd53ce4ec6debad92e3d681afaec9400e37cdf91bb8e2fdcdc4f639c
+trade-republic,Trade Republic,exchange,50,traderepublic.com,"trade republic,traderepublic.com",,manual,2026-12-12,true,846e5dbbab39f2d9853cb4388056f4765757bda37affdae6e7e84a04dbf0662e
+treasure-dao,Treasure DAO,nft_marketplace,50,treasure.lol,"treasure dao,treasure.lol",,manual,2026-12-12,true,e6952a45a6d56fc5b07109bda13f394f39050d8342c02d6cea388ac4cf327e4b
+victoria-vr,Victoria VR,nft_marketplace,50,victoriavr.com,"victoria vr,victoriavr.com",,manual,2026-12-12,true,e502a34ba638c419026b846085d4f1c374d350acdfef55469fd20c4c71ee35ff
+woorton,Woorton,otc_desk,50,woorton.com,"woorton,woorton.com",,manual,2026-12-12,true,7c6e949703010d71017a822a1eb677da1802945abeba51c5dc85438ed2e58789
+world-of-dypians,World of Dypians,nft_marketplace,50,worldofdypians.com,"world of dypians,worldofdypians.com",,manual,2026-12-12,true,2d180974ca9b99afc09a8c4101296280a817085458828a99a34cd41c0bfda045
+world-xyz,World,defi,50,world.xyz,"world,world xyz,world.xyz",,manual,2026-12-12,true,ff0a9a7e2f980f9ccbae0697a53637b98fe4334c787aa7ce999b261646992889
+worldcoin,Worldcoin,defi,50,world.org,"world.org,worldcoin",,manual,2026-12-12,true,b10178b03b986cb131328cdbc17f30520377998fe1752af6b27c1e8556a30fc6
+worldlibertyfi,World Liberty Fi,defi,50,worldlibertyfinancial.com,"world liberty fi,worldlibertyfi,worldlibertyfinancial.com",,manual,2026-12-12,true,eb3fee5aa0c30492bf9d1021db384d9cfe23ae5f5b34f80dedde54409d4b27a0
+xterio,Xterio,nft_marketplace,50,xter.io,"xter.io,xterio",,manual,2026-12-12,true,172df126f80ed9040228a7d55ddd36c9367f814f3ea408396e7fb35dbf429c7a
+yield-guild-games,Yield Guild Games,nft_marketplace,50,yieldguild.io,"yield guild games,yieldguild.io",,manual,2026-12-12,true,8eb1417413b04efcdda289f85d3c1ca7a38be16df35a2b29776c796d0b4dcfc5

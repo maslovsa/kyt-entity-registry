@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-10T15:19:23+00:00",
+  "generated_at": "2026-12-12T14:20:47+00:00",
   "entries": [
     {
       "slug": "catfee",
@@ -37780,6 +37780,430 @@
         "mudrex",
         "mudrex.com",
         "rpfas technologies"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "aavegotchi",
+      "category": "nft_marketplace",
+      "logo_path": "logos/nft_marketplace/aavegotchi.png",
+      "keywords": [
+        "aavegotchi",
+        "aavegotchi.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "alt-co",
+      "category": "otc_desk",
+      "logo_path": "logos/otc_desk/alt-co.png",
+      "keywords": [
+        "alt co",
+        "alt.co"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "antalpha",
+      "category": "custodian",
+      "logo_path": "logos/custodian/antalpha.png",
+      "keywords": [
+        "antalpha",
+        "antalpha.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "arcus",
+      "category": "dex",
+      "logo_path": "logos/dex/arcus.png",
+      "keywords": [
+        "arcus",
+        "arcus.xyz"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "aurory",
+      "category": "nft_marketplace",
+      "logo_path": "logos/nft_marketplace/aurory.png",
+      "keywords": [
+        "aurory",
+        "aurory.io"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "big-time",
+      "category": "nft_marketplace",
+      "logo_path": "logos/nft_marketplace/big-time.png",
+      "keywords": [
+        "big time",
+        "bigtime.gg"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "blockfills",
+      "category": "otc_desk",
+      "logo_path": "logos/otc_desk/blockfills.png",
+      "keywords": [
+        "blockfills",
+        "blockfills.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "bsdigital",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/bsdigital.png",
+      "keywords": [
+        "boerse stuttgart digital",
+        "bsdigital",
+        "bsdigital.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "cactus-custody",
+      "category": "custodian",
+      "logo_path": "logos/custodian/cactus-custody.png",
+      "keywords": [
+        "cactus custody",
+        "mycactus.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "caldera",
+      "category": "defi",
+      "logo_path": "logos/defi/caldera.png",
+      "keywords": [
+        "caldera",
+        "caldera.xyz"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "dbs",
+      "category": "bank",
+      "logo_path": "logos/bank/dbs.png",
+      "keywords": [
+        "dbs",
+        "dbs bank",
+        "dbs.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "defi-app",
+      "category": "defi",
+      "logo_path": "logos/defi/defi-app.png",
+      "keywords": [
+        "defi app",
+        "defi.app"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "gfal",
+      "category": "nft_marketplace",
+      "logo_path": "logos/nft_marketplace/gfal.png",
+      "keywords": [
+        "gfal",
+        "gfal.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "hedgehog-market",
+      "category": "defi",
+      "logo_path": "logos/defi/hedgehog-market.png",
+      "keywords": [
+        "hedgehog market",
+        "hedgehog.markets"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "into-space",
+      "category": "defi",
+      "logo_path": "logos/defi/into-space.png",
+      "keywords": [
+        "into space",
+        "into.space",
+        "space"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "keyrock",
+      "category": "otc_desk",
+      "logo_path": "logos/otc_desk/keyrock.png",
+      "keywords": [
+        "keyrock",
+        "keyrock.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "obyte",
+      "category": "defi",
+      "logo_path": "logos/defi/obyte.png",
+      "keywords": [
+        "obyte",
+        "obyte.org"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "opinion-labs",
+      "category": "defi",
+      "logo_path": "logos/defi/opinion-labs.png",
+      "keywords": [
+        "opinion labs",
+        "opinion.trade"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "pixels",
+      "category": "nft_marketplace",
+      "logo_path": "logos/nft_marketplace/pixels.png",
+      "keywords": [
+        "pixels",
+        "pixels.xyz"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "privacy-cash",
+      "category": "mixer",
+      "logo_path": "logos/mixer/privacy-cash.png",
+      "keywords": [
+        "privacy cash",
+        "privacycash.org"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "probable",
+      "category": "defi",
+      "logo_path": "logos/defi/probable.png",
+      "keywords": [
+        "probable",
+        "probable.markets"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "prospectors",
+      "category": "nft_marketplace",
+      "logo_path": "logos/nft_marketplace/prospectors.png",
+      "keywords": [
+        "prospectors",
+        "prospectors.io"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "prosper-so",
+      "category": "gambling",
+      "logo_path": "logos/gambling/prosper-so.png",
+      "keywords": [
+        "prosper",
+        "prosper so",
+        "prosper.so"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "rain-protocol",
+      "category": "defi",
+      "logo_path": "logos/defi/rain-protocol.png",
+      "keywords": [
+        "rain protocol",
+        "rain.one"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "river",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/river.png",
+      "keywords": [
+        "river",
+        "river.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "sipher",
+      "category": "nft_marketplace",
+      "logo_path": "logos/nft_marketplace/sipher.png",
+      "keywords": [
+        "playsipher.com",
+        "sipher"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "solforge-fusion",
+      "category": "nft_marketplace",
+      "logo_path": "logos/nft_marketplace/solforge-fusion.png",
+      "keywords": [
+        "solforge fusion",
+        "solforgefusion.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "tokenlon",
+      "category": "dex",
+      "logo_path": "logos/dex/tokenlon.png",
+      "keywords": [
+        "tokenlon",
+        "tokenlon.im"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "trade-republic",
+      "category": "exchange",
+      "logo_path": "logos/exchanges/trade-republic.png",
+      "keywords": [
+        "trade republic",
+        "traderepublic.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "treasure-dao",
+      "category": "nft_marketplace",
+      "logo_path": "logos/nft_marketplace/treasure-dao.png",
+      "keywords": [
+        "treasure dao",
+        "treasure.lol"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "victoria-vr",
+      "category": "nft_marketplace",
+      "logo_path": "logos/nft_marketplace/victoria-vr.png",
+      "keywords": [
+        "victoria vr",
+        "victoriavr.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "woorton",
+      "category": "otc_desk",
+      "logo_path": "logos/otc_desk/woorton.png",
+      "keywords": [
+        "woorton",
+        "woorton.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "world-of-dypians",
+      "category": "nft_marketplace",
+      "logo_path": "logos/nft_marketplace/world-of-dypians.png",
+      "keywords": [
+        "world of dypians",
+        "worldofdypians.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "world-xyz",
+      "category": "defi",
+      "logo_path": "logos/defi/world-xyz.png",
+      "keywords": [
+        "world",
+        "world xyz",
+        "world.xyz"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "worldcoin",
+      "category": "defi",
+      "logo_path": "logos/defi/worldcoin.png",
+      "keywords": [
+        "world.org",
+        "worldcoin"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "worldlibertyfi",
+      "category": "defi",
+      "logo_path": "logos/defi/worldlibertyfi.png",
+      "keywords": [
+        "world liberty fi",
+        "worldlibertyfi",
+        "worldlibertyfinancial.com"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "xterio",
+      "category": "nft_marketplace",
+      "logo_path": "logos/nft_marketplace/xterio.png",
+      "keywords": [
+        "xter.io",
+        "xterio"
+      ],
+      "product_aliases": [],
+      "sanctioned": false
+    },
+    {
+      "slug": "yield-guild-games",
+      "category": "nft_marketplace",
+      "logo_path": "logos/nft_marketplace/yield-guild-games.png",
+      "keywords": [
+        "yield guild games",
+        "yieldguild.io"
       ],
       "product_aliases": [],
       "sanctioned": false
